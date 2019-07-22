@@ -8,7 +8,7 @@
 | /thesis/:_thesisId_ | GET  | | Get the specified thesis | No |
 | /thesis/completed | GET  | | Get all completed thesis | No |
  
-<h3> Routes for professors theses </h3>
+<h3> Routes for professors theses: </h3>
 
 | URL  | METHOD | QUERY PARAMS | Description | Authorization |
 | ------------- | ------------ |  ------------| ----------| ---------- |
@@ -17,7 +17,7 @@
 | /professor/thesis | POST  |  | Create a new Thesis | Professor Token |
 | /professor/thesis/:_thesisId_ | PUT|  | Update specified thesis | Professor Token |
 
-<h3> Routes for requests </h3>
+<h3> Routes for requests: </h3>
 
 | URL  | METHOD | QUERY PARAMS | Description | Authorization |
 | ------------- | ------------ |  ------------| ----------| ---------- |
