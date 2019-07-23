@@ -44,7 +44,7 @@
 <h3> Routes for professor to propose another supervisor: </h3>
  
 | URL  | METHOD | QUERY PARAMS | Description | Authorization |
-| ------------- | ------------ |  ------------| ----------| ---------- |
+| ------------- | ------------ |  ------------| ----------| ---------------- |
 | /professor/propose_supervisor/:_supervisorId_/:_thesisId_| POST| | Propose the specified professor to supervise the specified thesis | Professor Token|
 | /professor/accept_supervisor| GET| | Get the accepted supervision requests from professors  | Professor Token|
 | /professor/accept_supervisor/:_supervise_requestId_/| GET| | Get the specified accepted supervision request from professors  | Professor Token|
