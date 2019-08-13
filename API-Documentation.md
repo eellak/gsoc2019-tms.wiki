@@ -79,6 +79,29 @@
 | /student/request/:_requestId_/accepted | GET | Get specified accepted request from professors | Student Token |
 | /student/request/:_requestId_/accepted | GET | Confirm request, the specified thesis of professor is assigned to the student. All other requests of user(student) are deleted | Student Token |
 
+<h3> Student propose thesis (pending) </h3>
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ |  ------------| ----------| ---------------- |
+| /student/pending | GET | Get all pending theses of user(student) | Student Token |
+| /student/pending/:_thesisId_ | GET | Get specified pending thesis of user(student) | Student Token |
+| /student/pending | POST | Create a thesis. It remains pending until a professor accept the thesis and student confirms the request | Student Token |
+| /student/pending/:_thesisId_ | DELETE | Delete specified pending thesis of user(student) | Student Token |
+| /student/pending/accepted | GET | Get all accepted pending thesis of user(student) | Student Token |
+| /student/pending/:_pendingId_/accepted | GET | Get accepted specified pending thesis of user(student) | Student Token |
+| /student/pending/:_pendingId_/accepted | POST | Confirm the accepted pending thesis from professor. Now thesis is currently available for assigning to a student   | Student Token |
+
+<h3> Student Assigned Thesis </h3>
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ |  ------------| ----------| ---------------- |
+| /student/thesis| GET | Get the assigned thesis of user(student) | Student Token |
+| /student/draft/:_assigned_thesisId_| GET | Get the drafts name (no data) of the assigned thesis | Student Token |
+| /student/draft/:_assigned_thesisId_/:_draftId_| GET | Get the specified draft data of the assigned thesis | Student Token |
+| /student/draft/:_assigned_thesisId_| POST | Create a draft for the specified thesis| Student Token |
+
+
+
 
 
 
