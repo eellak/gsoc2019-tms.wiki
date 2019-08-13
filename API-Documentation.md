@@ -8,6 +8,8 @@
 | /thesis/:_thesisId_ | GET  | | Get the specified thesis | No |
 | /thesis/completed | GET  | | Get all completed thesis | No |
  
+<h2> Professor </h2>
+
 <h3> Routes for professors theses: </h3>
 
 | URL  | METHOD | QUERY PARAMS | Description | Authorization |
@@ -16,6 +18,7 @@
 | /professor/:_thesisId_ | GET  | | Get the specified thesis of user(professor) | Professor Token |
 | /professor/thesis | POST  |  | Create a new Thesis | Professor Token |
 | /professor/thesis/:_thesisId_ | PUT|  | Update specified thesis | Professor Token |
+| /professor/thesis/:_thesisId_ | DELETE | Delete specified thesis | Professor Token
 
 <h3> Routes for requests: </h3>
 
@@ -49,6 +52,32 @@
 | /professor/accept_supervisor| GET| | Get the accepted supervision requests from professors  | Professor Token|
 | /professor/accept_supervisor/:_supervise_requestId_/| GET| | Get the specified accepted supervision request from professors  | Professor Token|
 | /professor/accept_supervisor/:_supervise_requestId_/| POST| | Confirm the supervision request.  | Professor Token|
+
+<h3> Routes for professor to get drafts of students in assigned thesis: </h3>
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ |  ------------| ----------| ---------------- |
+| /professor/draft/:_assigned_thesisId_ | GET | Get drafts names of specified assigned thesis | Professor Token |
+| /professor/draft/:_assigned_thesisId_/:_draftId_ | GET | Get specified draft data of specified assigned thesis | Professor Token |
+
+<h2> Student routes </h2>
+
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ |  ------------| ----------| ---------------- |
+| /student/check/:_thesisId_ | GET | Check if student has applied in a specified thesis. | Student Token |
+| /student/check_assigned | GET | Check if student has assigned to a thesis. | Student Token
+
+<h3> Student requests </h3>
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ |  ------------| ----------| ---------------- |
+| /student/request | GET | Get all requests of user(student) | Student Token |
+| /student/request/:_thesisId_ | POST| Apply for the specified thesis | Student Token |
+| /student/request:_requestId_ | Delete | Delete specified request | Student Token
+| /student/request/accepted | GET | Get all accepted requests from professors | Student Token |
+| /student/request/:_requestId_/accepted | GET | Get specified accepted request from professors | Student Token |
+| /student/request/:_requestId_/accepted | GET | Confirm request, the specified thesis of professor is assigned to the student. All other requests of user(student) are deleted | Student Token |
 
 
 
