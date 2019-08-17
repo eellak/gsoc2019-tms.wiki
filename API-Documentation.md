@@ -8,7 +8,7 @@
 | /thesis/:_thesisId_ | GET  | | Get the specified thesis | No |
 | /thesis/completed | GET  | | Get all completed thesis | No |
  
-<h2> Professor </h2>
+<h2> Professor Routes </h2>
 
 <h3> Routes for professors theses: </h3>
 
@@ -60,7 +60,7 @@
 | /professor/draft/:_assigned_thesisId_ | GET | Get drafts names of specified assigned thesis | Professor Token |
 | /professor/draft/:_assigned_thesisId_/:_draftId_ | GET | Get specified draft data of specified assigned thesis | Professor Token |
 
-<h2> Student routes </h2>
+<h2> Student Routes </h2>
 
 
 | URL  | METHOD | QUERY PARAMS | Description | Authorization |
@@ -93,12 +93,30 @@
 
 <h3> Student Assigned Thesis </h3>
 
-| URL  | METHOD | QUERY PARAMS | Description | Authorization |
-| ------------- | ------------ |  ------------| ----------| ---------------- |
+| URL  | METHOD | Description | Authorization |
+| ------------- |  ------------| ----------| ---------------- |
 | /student/thesis| GET | Get the assigned thesis of user(student) | Student Token |
 | /student/draft/:_assigned_thesisId_| GET | Get the drafts name (no data) of the assigned thesis | Student Token |
 | /student/draft/:_assigned_thesisId_/:_draftId_| GET | Get the specified draft data of the assigned thesis | Student Token |
 | /student/draft/:_assigned_thesisId_| POST | Create a draft for the specified thesis| Student Token |
+
+<h2> External Routes </h2>
+
+
+| URL  | METHOD | Description | Authorization |
+| ------------- | ------------ |  ----------| ---------------- |
+| /external/signup| POST | Register External user. In request body there should be an email and password| |
+| /external/login| POST | Login External user. In request body there should be an email and password. A jwt token is send to client | |
+
+| /external/pending| GET| Get all theses of user(external) | External Token |
+| /external/pending/:_pendingId_| GET| Get specified pending thesis of user(external) | External Token |
+| /external/pending| POST | Create pending thesis. | External Token |
+| /external/pending/accepted| GET| Get all accepted pending theses of user(external) | External Token |
+| /external/pending/:_pendingId_/accepted| GET| Get specified accepted pending thesis of user(external) | External Token |
+| /external/pending/:_pendingId_/accepted| POST | Confirm the accepted pending thesis from professor. Now thesis is currently available for assigning to a student   | External Token |
+| /external/thesis/file:/_thesisId_ | POST | Post pdf file of specified pending thesis  | External Token |
+| /external/thesis/_thesisId_ | PUT | Edit specified thesis | External Token |
+| /external/file:/_thesisId_/:_fileId_ | DELETE| Delete specified pdf file of thesis  | External Token |
 
 
 
