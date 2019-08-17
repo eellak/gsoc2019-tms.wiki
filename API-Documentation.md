@@ -1,12 +1,16 @@
 <h1> Api Documentation </h1>
 
-<h3> Get thesis information: </h3>
+<h2> Thesis Routes </h2>
 
 | URL  | METHOD | QUERY PARAMS | Description | Authorization |
 | ------------- | ------------ | -------------| ----------| ---------- |
 | /thesis   | GET | page:integer ,university:id,professor:id| Get all available thesis | No |
 | /thesis/:_thesisId_ | GET  | | Get the specified thesis | No |
 | /thesis/completed | GET  | | Get all completed thesis | No |
+| /thesis/file/:_thesisId_ | GET  | | Get files of the specified thesis | No |
+| /thesis/file/:_fileId_| GET  | | Get specified file | No |
+
+
  
 <h2> Professor Routes </h2>
 
