@@ -107,7 +107,6 @@
 | ------------- | ------------ |  ----------| ---------------- |
 | /external/signup| POST | Register External user. In request body there should be an email and password| |
 | /external/login| POST | Login External user. In request body there should be an email and password. A jwt token is send to client | |
-
 | /external/pending| GET| Get all theses of user(external) | External Token |
 | /external/pending/:_pendingId_| GET| Get specified pending thesis of user(external) | External Token |
 | /external/pending| POST | Create pending thesis. | External Token |
