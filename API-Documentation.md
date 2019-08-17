@@ -11,6 +11,44 @@
 | /thesis/file/:_fileId_| GET  | | Get specified file | No |
 
 
+
+<h2> University Routes </h2>
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ | -------------| ----------| ---------- |
+| /university| GET | page:integer | Get all universities| No |
+| /university/:_universityId_| GET | | Get specified university by Id| No |
+
+<h2> Admin Routes </h2>
+
+<h3> Admin for external routes </h3>
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ | -------------| ----------| ---------- |
+| /admin/create_external | POST | email,password in Post body| Create external user | Admin token |
+| /admin/get_externals| POST | page:integer | Get externals users | Admin token |
+| /admin/get_external/:_userId_| GET | | Get specified external by id | Admin token |
+| /admin/delete_external/:userId| DELETE | | Delete specified external | Admin token |
+| /admin/get_not_active_externals| POST | page:integer | Get all not-active externals users | Admin token |
+| /admin/activate_external/:_userId_| POST | | Activate external with the specified Id| Admin token |
+
+<h3> Admin for user routes </h3>
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ | -------------| ----------| ---------- |
+| /admin/get_users| GET| page:integer | Get all users | Admin token |
+| /admin/get_user/:_userId_| GET | | Get specified user by Id| Admin token |
+| /admin/delete_user/:_userId_ | DELETE || Delete specified user| Admin token |
+
+<h3> Admin for university routes </h3>
+
+
+| URL  | METHOD | QUERY PARAMS | Description | Authorization |
+| ------------- | ------------ | -------------| ----------| ---------- |
+| /admin/create_university| POST | _name_ of university in Post body  | Create university | Admin token |
+| /admin/delete_university/:_universityId_ | DELETE | | Delete specified university | Admin token |
+| /admin/application_period | POST |_application_period_start_ and _application_period_end in Post body| Specify the application period | Admin token |
+
  
 <h2> Professor Routes </h2>
 
