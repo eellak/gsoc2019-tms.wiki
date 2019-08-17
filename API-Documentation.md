@@ -113,9 +113,9 @@
 | /external/pending/accepted| GET| Get all accepted pending theses of user(external) | External Token |
 | /external/pending/:_pendingId_/accepted| GET| Get specified accepted pending thesis of user(external) | External Token |
 | /external/pending/:_pendingId_/accepted| POST | Confirm the accepted pending thesis from professor. Now thesis is currently available for assigning to a student   | External Token |
-| /external/thesis/file:/_thesisId_ | POST | Post pdf file of specified pending thesis  | External Token |
+| /external/thesis/file/:_thesisId_ | POST | Post pdf file of specified pending thesis  | External Token |
 | /external/thesis/_thesisId_ | PUT | Edit specified thesis | External Token |
-| /external/file:/_thesisId_/:_fileId_ | DELETE| Delete specified pdf file of thesis  | External Token |
+| /external/file/:_thesisId_/:_fileId_ | DELETE| Delete specified pdf file of thesis  | External Token |
 
 
 
