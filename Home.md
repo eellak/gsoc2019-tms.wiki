@@ -14,9 +14,9 @@
 <h2> Table of Contents</h2>
 
 - [API Documentation](./API-Documentation)
-- [Architecture design]()
-- [Register-Login]()
-- [SSO Documentation]()
+- [Architecture design](./Architecture-Design)
+- [Register-Login](./Register-and-Login-as-External-user)
+- [SSO Documentation](./Single-Sign-On-Documentation)
 
 
 
