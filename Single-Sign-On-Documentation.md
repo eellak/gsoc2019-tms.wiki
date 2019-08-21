@@ -4,7 +4,7 @@ The students,professors and the secretaries will connect to the system with SSO 
 
 How to use it:
 
-In the [ssoauth.js](../../blob/master/backend/ssoauth.js) configure the [passport](http://www.passportjs.org/packages/passport-saml-too/) SamlStrategy with fields : 
+In the [ssoauth.js](https://github.com/eellak/gsoc2019-tms/blob/master/backend/ssoauth.js) configure the [passport](http://www.passportjs.org/packages/passport-saml-too/) SamlStrategy with fields : 
  
 - path: 
 - entryPoint: The entry url of the saml identity provider
