@@ -135,4 +135,4 @@ In order to replace Auth0 and integrate an indentity provider of a university yo
 - name  - Name of user
 - lastname - Lastname of user
 - role -  Role of user : (student,professor,secretariat)
-- university - University of user
+- university - University of user. 
