@@ -5,8 +5,8 @@
 
 You have to install the following:
 
-* [Node js](https://nodejs.org/en/download/) for the backend side
-* [Angular](https://angular.io/) for the frontend side
+* [Node js](https://nodejs.org/en/download/) for the [backend side](https://github.com/eellak/gsoc2019-tms/tree/master/backend)
+* [Angular](https://angular.io/) for the [frontend side](https://github.com/eellak/gsoc2019-tms/tree/master/frontend)
 * [MongoDB](https://www.mongodb.com/) for database
 
 <h2> Installation Steps </h2>
